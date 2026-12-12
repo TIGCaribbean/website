@@ -1,18 +1,99 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-1+s6j63W81Gq56qElWfRF/Hx2a6jXTaow7dM5tXCAn8='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The Intelligence Generation is a free digital book in development for Caribbean undergraduates navigating work, learning and an uncertain future with AI."><title>Unlocking Intelligence | The Intelligence Generation</title><style>
-:root{--ink:#122c35;--gold:#dfc48c;--paper:#f8f7f2}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,sans-serif}header,main>section,footer{padding:clamp(24px,6vw,84px) max(6vw,calc((100vw - 1120px)/2))}header{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:20px;padding-bottom:20px;background:white;font-weight:700;letter-spacing:.03em}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{font-size:13px;color:inherit;text-decoration:none}h1,h2,p{margin-top:0}h1{font:700 clamp(40px,6vw,76px)/1.04 Georgia,serif;letter-spacing:-.04em;margin-bottom:24px}h2{font:700 clamp(27px,4vw,42px)/1.12 Georgia,serif}p{max-width:65ch}small,.eyebrow{font-size:12px;letter-spacing:.15em;text-transform:uppercase}.hero{background:var(--ink);color:white;display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:50px}.hero p{color:#d4dfdf;font-size:18px}.hero .eyebrow{color:var(--gold)}.book{aspect-ratio:3/4;max-width:280px;margin:auto;background:var(--gold);color:var(--ink);padding:28px;border-left:9px solid #b69d66;box-shadow:12px 12px 0 #091c23;display:flex;flex-direction:column;justify-content:space-between}.book strong{font:700 clamp(24px,4vw,38px)/1 Georgia,serif}.book svg{width:100%;height:auto}.cta{display:inline-block;background:var(--gold);color:var(--ink);padding:12px 22px;border-radius:4px;text-decoration:none;font-weight:700}.countries{background:#e8e5dc;padding-top:20px;padding-bottom:20px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.cards article{padding:22px;border-top:2px solid #b69d66;background:white}.cards h3{margin:0 0 8px}.notice{border-left:3px solid #b69d66;padding-left:16px}footer{background:var(--ink);color:#d4dfdf;padding-top:24px;padding-bottom:24px;font-size:13px}a:focus-visible{outline:3px solid #c17b20;outline-offset:4px}@media(max-width:680px){header{display:block}nav{margin-top:8px}.hero,.cards{grid-template-columns:1fr}.hero{gap:32px}.book{width:65%}}
-.book-preview{margin-top:28px;border-left:5px solid var(--gold);background:var(--ink);color:white}
-.book-preview summary{display:grid;justify-items:start;gap:12px;padding:clamp(22px,4vw,46px);cursor:pointer;list-style:none}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'sha256-NOAlQiKOsKitsO/TilvzzfNf3ts/2XM+xjKhunospEU='; base-uri 'none'; form-action 'none'"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="The Intelligence Generation is a free digital book in development for Caribbean undergraduates navigating work, learning and an uncertain future with AI."><title>Unlocking Intelligence | The Intelligence Generation</title><style>
+:root {
+  --navy: #001c5a;
+  --ink: #102654;
+  --blue: #134d97;
+  --accent: #6bbaef;
+  --tint: #eaf5fd;
+  --paper: #f7fbfe;
+  --line: #ccdeef;
+  --focus: var(--blue);
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.65 system-ui, sans-serif; }
+header, main > section, footer { padding: clamp(24px, 6vw, 84px) max(6vw, calc((100vw - 1120px) / 2)); }
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px 28px;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--line);
+  background: white;
+}
+.site-brand { display: grid; gap: 2px; }
+.site-title { color: var(--navy); font-size: 19px; font-weight: 800; letter-spacing: -.035em; }
+.hub-credit { color: #365273; font-size: 13px; }
+.hub-credit a { font-weight: 700; }
+nav { display: flex; gap: 8px 18px; flex-wrap: wrap; }
+nav a { color: var(--navy); font-size: 13px; font-weight: 700; text-decoration: none; }
+nav a:hover { text-decoration: underline; }
+a { color: var(--blue); text-underline-offset: 3px; }
+a:focus-visible, .book-preview summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+h1, h2, p { margin-top: 0; }
+h1 { margin-bottom: 24px; font-size: clamp(38px, 5.7vw, 72px); font-weight: 800; line-height: 1.04; letter-spacing: -.055em; }
+h2 { font-size: clamp(26px, 3.8vw, 42px); font-weight: 780; line-height: 1.12; letter-spacing: -.035em; }
+p { max-width: 65ch; }
+small, .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.hero, .book-preview, footer { --focus: var(--accent); background: var(--navy); color: white; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); align-items: center; gap: clamp(30px, 6vw, 72px); }
+.hero p { color: #dbeaff; font-size: 18px; }
+.hero .eyebrow { color: var(--accent); font-size: 12px; }
+.book {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  aspect-ratio: 3 / 4;
+  width: 100%;
+  max-width: 280px;
+  margin: auto;
+  padding: clamp(18px, 3vw, 28px);
+  border-left: 8px solid var(--accent);
+  background: var(--tint);
+  color: var(--navy);
+  box-shadow: 12px 12px 0 #000e30;
+}
+.book strong { font-size: clamp(24px, 3.2vw, 36px); font-weight: 800; line-height: 1.05; letter-spacing: -.045em; }
+.book svg { width: 100%; height: auto; }
+.cta, .book-preview-action {
+  display: inline-block;
+  border-radius: 4px;
+  background: var(--accent);
+  color: var(--navy);
+  font-weight: 750;
+}
+.cta { padding: 12px 22px; text-decoration: none; }
+.cta:hover, .book-preview summary:hover .book-preview-action { background: #a9d8f7; }
+.countries { padding-block: 20px; background: var(--tint); }
+#about, #research { background: white; }
+#approach { background: var(--tint); }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.cards article { padding: 22px; border: 1px solid var(--line); border-top: 3px solid var(--accent); background: white; }
+.cards h3 { margin: 0 0 8px; color: var(--navy); line-height: 1.25; }
+.cards p { margin-bottom: 0; }
+footer { padding-block: 24px; color: #dbeaff; font-size: 13px; }
+.book-preview { margin-top: 28px; border-left: 5px solid var(--accent); }
+.book-preview summary { display: grid; justify-items: start; gap: 12px; padding: clamp(22px, 4vw, 46px); cursor: pointer; list-style: none; }
 .book-preview summary::-webkit-details-marker{display:none}
-.book-preview summary:focus-visible{outline:3px solid #c17b20;outline-offset:4px}
-.book-preview .eyebrow,.book-preview a{color:var(--gold)}
-.book-preview-title{max-width:27ch;font:700 clamp(28px,4.5vw,48px)/1.12 Georgia,serif}
-.book-preview-action{display:inline-block;padding:6px 14px;border-radius:4px;background:var(--gold);color:var(--ink);font-weight:700;font-size:14px}
-.book-preview[open] .preview-show,.book-preview:not([open]) .preview-hide{display:none}
-.book-preview p{margin:0;max-width:75ch;padding:0 clamp(22px,4vw,46px) clamp(22px,4vw,46px)}
+.book-preview .eyebrow, .book-preview a { color: var(--accent); }
+.book-preview-title { max-width: 28ch; font-size: clamp(28px, 4.5vw, 48px); font-weight: 800; line-height: 1.09; letter-spacing: -.035em; }
+.book-preview-action { padding: 6px 14px; font-size: 14px; }
+.book-preview[open] .preview-show, .book-preview:not([open]) .preview-hide { display: none; }
+.book-preview p { margin: 0; max-width: 75ch; padding: 0 clamp(22px, 4vw, 46px) clamp(22px, 4vw, 46px); }
+@media (max-width: 780px) {
+  header { align-items: flex-start; flex-direction: column; gap: 12px; }
+}
+@media (max-width: 680px) {
+  .hero, .cards { grid-template-columns: 1fr; }
+  .book { width: min(78%, 280px); }
+}
 </style></head>
 <body>
   <header>
-    <span>UNLOCKING INTELLIGENCE</span>
+    <div class="site-brand">
+      <span class="site-title">Unlocking Intelligence</span>
+      <span class="hub-credit">Initiated by members of the <a href="https://initiatives.weforum.org/kingston-hub">Global Shapers Kingston Hub</a></span>
+    </div>
     <nav aria-label="Main navigation">
       <a href="#about">The book</a>
       <a href="#foundations">Start here</a>
@@ -33,7 +114,7 @@
       <div class="book" aria-label="Concept cover for The Intelligence Generation">
         <small>Flagship publication</small>
         <strong>The Intelligence<br>Generation</strong>
-        <svg viewBox="0 0 160 120" aria-hidden="true" fill="none" stroke="#34565a">
+        <svg viewBox="0 0 160 120" aria-hidden="true" fill="none" stroke="#134d97">
           <ellipse cx="80" cy="60" rx="22" ry="52" transform="rotate(-35 80 60)"/>
           <ellipse cx="80" cy="60" rx="32" ry="52" transform="rotate(-20 80 60)"/>
           <ellipse cx="80" cy="60" rx="42" ry="52"/>
